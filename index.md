@@ -14,7 +14,7 @@ Before joining UVA, I was a postdoctoral research associate in the [Department o
 
 I received my PhD in Statistics from the [Department of Statistical Science](https://stat.duke.edu) at Duke University where I was advised by [Peter Hoff]. Prior to that, I was an Associate Computational Biologist with the [Cancer Data Science](http://cancerdatascience.org) team at the Broad Institute of MIT and Harvard.
 
-As of January 2024, I am the Secretary of the [Junior Section of the International Society for Bayesian Analysis (j-ISBA)](https://j-isba.github.io/index.html).
+From January 2024 to January 2026, I served as the Secretary of the [Junior Section of the International Society for Bayesian Analysis (j-ISBA)](https://j-isba.github.io/index.html).
 
 ## Contact
 
