@@ -8,13 +8,14 @@ permalink: /teaching/
 
 **2026:**
 
-DS 6300 - Theory I: Probability & Stochastic Processes
+DS 6300 - [Theory I: Probability & Stochastic 
+Processes](https://uvads.github.io/DS6300/)
 
 DS 6310 - [Theory II: Inference & Prediction](https://uvads.github.io/DS6310/)
 
 **2025:**
 
-DS 6300 - [Theory I: Probability & Stochastic Processes](https://uvads.github.io/DS6300/)
+DS 6300 - Theory I: Probability & Stochastic Processes
 
 ### UNC Chapel Hill
 
