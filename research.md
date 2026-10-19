@@ -8,11 +8,13 @@ For an up-to-date list of publications, please see [Google Scholar](https://scho
 
 ### Preprints
 
-1. **Bryan, JG**, Zhou, H, and Li, D. "[Subscedastic weighted least squares estimates](https://arxiv.org/abs/2404.00753)." https://arxiv.org/abs/2404.00753.
+1. **Bryan, J**, Hoff, P, and Reeves, G. "[Efficient spectral unmixing using endmember variability](https://arxiv.org/abs/2610.23793)." https://arxiv.org/abs/2610.23793.
 
-2. Niu, H, **Bryan, JG**, Li, X, and Li, D. "[Incorporating LLM Embeddings for Variation Across the Human Genome](https://arxiv.org/abs/2509.20702)." https://arxiv.org/abs/2509.20702.
+2. **Bryan, JG**, Zhou, H, and Li, D. "[Subscedastic weighted least squares estimates](https://arxiv.org/abs/2404.00753)." https://arxiv.org/abs/2404.00753.
 
-3. **Bryan, JG**, Niu, H, and Li, D. "[Incorporating Large Language Model-Derived Information into Hypothesis Testing for Genomics.](https://www.biorxiv.org/content/10.1101/2025.04.30.651464v2)"
+3. Niu, H, **Bryan, JG**, Li, X, and Li, D. "[Incorporating LLM Embeddings for Variation Across the Human Genome](https://arxiv.org/abs/2509.20702)." https://arxiv.org/abs/2509.20702.
+
+4. **Bryan, JG**, Niu, H, and Li, D. "[Incorporating Large Language Model-Derived Information into Hypothesis Testing for Genomics.](https://www.biorxiv.org/content/10.1101/2025.04.30.651464v2)"
 
 ### Publications
 
