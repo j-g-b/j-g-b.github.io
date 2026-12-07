@@ -6,6 +6,12 @@ permalink: /teaching/
 
 ### University of Virginia
 
+**2027**
+
+DS 6210 - Computation II: Numerical Analysis & Optimization
+
+DS 6310 - Theory II: Inference & Prediction
+
 **2026:**
 
 DS 6300 - [Theory I: Probability & Stochastic 
