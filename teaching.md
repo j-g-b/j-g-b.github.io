@@ -8,16 +8,18 @@ permalink: /teaching/
 
 **2027**
 
-DS 6210 - Computation II: Numerical Analysis & Optimization
+DS 6210 - [Computation II: Numerical Analysis & 
+Optimization](https://uvads.github.io/DS6210/)
 
-DS 6310 - Theory II: Inference & Prediction
+DS 6310 - [Theory II: Inference & 
+Prediction](https://uvads.github.io/DS6310/)
 
 **2026:**
 
 DS 6300 - [Theory I: Probability & Stochastic 
 Processes](https://uvads.github.io/DS6300/)
 
-DS 6310 - [Theory II: Inference & Prediction](https://uvads.github.io/DS6310/)
+DS 6310 - Theory II: Inference & Prediction
 
 **2025:**
 
